@@ -77,17 +77,16 @@ EdgeGuard AI is currently a prototype.
 
 ## 7. Project Resources
 
-**Hugging Face Dataset:**  
-https://huggingface.co/datasets/quanatarabharath17/adaption-web-security-threat-detection
+### Kaggle
 
-**Hugging Face Model:**  
-https://huggingface.co/quanatarabharath17/adaption_web_security_threat_detectio
+- **Notebook:** https://www.kaggle.com/code/bharathroboticsai/notebookada5414f3b
+- **Model:** https://www.kaggle.com/models/bharathroboticsai/edgeguard-web-security-mixtral-17an
+- **Dataset:** https://www.kaggle.com/datasets/bharathroboticsai/adaption-web-security-threat-detection
 
-**Kaggle Model:**  
-https://www.kaggle.com/models/bharatroboticsai/edgeguard-web-security-mixtral-17an
+### Hugging Face
 
-**Kaggle Notebook:**  
-https://www.kaggle.com/code/bharatroboticsai/notebookada5414f3b
+- **Dataset:** https://huggingface.co/datasets/quanatarabharath17/adaption-web-security-threat-detection
+- **Model:** https://huggingface.co/quanatarabharath17/adaption_web_security_threat_detectio
 
 ## 8. Project Goal
 
